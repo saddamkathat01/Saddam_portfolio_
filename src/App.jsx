@@ -36,9 +36,9 @@ import {
 
 // --- BRAND LOGO & HEADSHOT CONFIGURATION ---
 // Apne logo ka URL ya public folder path yahan dalein (e.g. './logo.png' ya 'https://...')
-const BRAND_LOGO_URL = 'public/ico.png';
+const BRAND_LOGO_URL = '/ico.png';
 // Apni professional headshot photo ka path ya URL yahan dalein (e.g. './saddam.jpg' ya 'https://...')
-const HEADSHOT_IMAGE_URL = 'public/saddam-kathat.webp';
+const HEADSHOT_IMAGE_URL = '/saddam-kathat.webp';
 // Suptatech ka live URL yahan update karein
 const SUPTATECH_LIVE_URL = 'https://suptatech.com';
 
